@@ -1,0 +1,1 @@
+var o=[{path:``,loadComponent:()=>import(`./chunk-CoBtI4-N.js`).then(t=>t.ActivityComponent)}];export{o as routes};

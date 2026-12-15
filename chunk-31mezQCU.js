@@ -1,0 +1,1 @@
+var t=[{path:``,loadComponent:()=>import(`./chunk-9x_ZIPKa.js`).then(o=>o.OrdersComponent)}];export{t as routes};
